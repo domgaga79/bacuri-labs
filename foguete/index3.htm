@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="foguete.png" type="image/png">
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4=" crossorigin="anonymous"></script>
+
+<style>
+
+:root{
+    --altura: '';
+    --altura2: '';
+    --largura: '';
+}
+
+body {
+	background-color: black;
+}
+
+.rocket {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  animation: move 4000ms ease-out;
+  cursor: pointer;
+}
+
+
+
+.rocket2 {
+  position: absolute;
+  right: 0;
+  top: 0;
+  animation: move2 4000ms ease-out;
+  cursor: pointer
+}
+
+
+.rocket3 {
+  position: absolute;
+  left: 0;
+  top: 0;
+  animation: move3 4000ms ease-out;
+  cursor: pointer
+}
+
+
+.rocket4 {
+  position: absolute;
+  left: 0;
+  top: var(--altura);
+  animation: move4 4000ms ease-out;
+  cursor: pointer
+}
+
+
+
+@keyframes move {
+  0% {
+    right: 110vw;
+    transform: rotate(90deg);
+    bottom: 50px;
+  }
+
+  60% {
+    transform: rotate(90deg);
+  }
+  
+  80% {
+    right: 0;
+    transform: rotate(0deg);
+	bottom: 50px;
+  }
+  
+  100% {
+    right: 0;
+    bottom: 0;
+  }  
+}
+
+
+
+
+
+@keyframes move2 {
+  0% {
+    top: var(--altura);
+    transform: rotate(0deg);
+  }
+  
+  60% {
+    transform: rotate(0deg);
+  }
+  
+  80% {
+    top: 50px;
+    transform: rotate(-180deg);
+  }
+  
+  100% {
+    top: 0;
+    transform: rotate(-180deg);
+  }
+}
+
+
+
+
+
+
+@keyframes move3 {
+  0% {
+    top: 0;
+    left: var(--largura);
+    transform: rotate(0deg);
+  }
+  
+  20% {
+    top: 50px;
+    left: var(--largura);
+    transform: rotate(90deg);
+  }
+  
+  60% {
+    transform: rotate(90deg);
+  }
+  
+  80% {
+    top: 50px;
+    left: 0;
+    transform: rotate(0deg);
+  }
+  
+  100% {
+    top: 0;
+    left: 0;
+    transform: rotate(0deg);
+  }
+}
+
+
+
+
+
+@keyframes move4 {
+  0% {
+    top: 0;
+    transform: rotate(0deg);
+  }
+  
+  60% {
+    transform: rotate(0deg);
+  }
+  
+  
+  80% {
+    top: var(--altura2);
+    transform: rotate(-180deg);
+  }
+  
+  
+  100% {
+    top: var(--altura);
+    transform: rotate(-180deg);
+  }
+}
+
+
+
+
+
+
+  #foguete2 {
+      transform: rotate(-180deg);
+  }
+
+
+  #foguete3 {
+      transform: rotate(-180deg);
+  }
+  
+  
+  #foguete4 {
+      transform: rotate(0deg);
+  }
+  
+  
+</style>
+</head>
+
+<body>
+
+	<div class="container">
+		<div id="div_foguete" class="rocket">
+			<img id="foguete" src="foguete.gif" width="150px" />
+		</div>
+	</div>
+	
+	<script>
+        var root = document.documentElement
+        var coordenadas = document.getElementById("foguete").getBoundingClientRect()
+        var altura = coordenadas.top
+        altura = altura+'px'
+	    root.style.setProperty('--altura', altura)
+	    
+        setTimeout(() => {
+            $("#foguete").attr('src', "foguete_stop.gif")
+            		
+    		$("#foguete").click(function(){
+    		    $("#div_foguete").removeClass("rocket").addClass("rocket2")
+                $("#foguete").attr('src', "foguete.gif")
+                
+                setTimeout(() => {
+                    $("#foguete").attr('src', "foguete_stop.gif")
+                    $("#foguete").attr('id', "foguete2")
+                    
+                    
+                    
+                                		
+            		$("#foguete2").click(function(){
+            		    var coordenadas = this.getBoundingClientRect()
+                        var largura_calc = coordenadas.left
+                        
+                        largura2 = largura_calc-150+'px'
+                        largura = largura_calc+'px'
+                	    root.style.setProperty('--largura', largura)
+                	    root.style.setProperty('--largura2', largura2)
+                	    
+	    
+            		    $("#div_foguete").removeClass("rocket2").addClass("rocket3")
+                        $("#foguete2").attr('src', "foguete.gif")
+                        
+                        setTimeout(() => {
+                            $("#foguete2").attr('src', "foguete_stop.gif")
+                            $("#foguete2").attr('id', "foguete3")
+                            
+                            
+
+                                
+                            $("#foguete3").click(function(){
+                                var altura_calc = window.screen.height;
+                                
+                                altura = altura_calc-175-97
+                                altura2 = altura-50-25
+                                
+                                altura = altura+'px'
+                                altura2 = altura2+'px'
+                                
+                                
+                        	    root.style.setProperty('--altura', altura)
+                        	    root.style.setProperty('--altura2', altura2)
+                        	    
+        	    
+                    		    $("#div_foguete").removeClass("rocket3").addClass("rocket4")
+                                $("#foguete3").attr('src', "foguete.gif")
+                                
+                                setTimeout(() => {
+                                    $("#foguete3").attr('src', "foguete_stop.gif")
+                                    $("#foguete3").attr('id', "foguete4")
+
+                                }, 4000)
+                            })
+                                
+                        }, 4000)
+                    })
+                    
+                    
+                }, 4000)
+    		})
+        }, 4000)
+
+	</script>
+
+	
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.5ecf562b.css",
+    "main.js": "/static/js/main.94d58439.js",
+    "static/media/back.gif": "/static/media/back.6c7e4f9c0fe4f67ee722.gif",
+    "static/media/HugMeTight.ttf": "/static/media/HugMeTight.0a2150969e2db4460e49.ttf",
+    "index.html": "/index.html",
+    "main.5ecf562b.css.map": "/static/css/main.5ecf562b.css.map",
+    "main.94d58439.js.map": "/static/js/main.94d58439.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5ecf562b.css",
+    "static/js/main.94d58439.js"
+  ]
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="foguete.png" type="image/png">
+
+<style>
+
+body {
+	background-color: black;
+}
+
+@media (max-width: 519px) {
+  .rocket {
+      right: 0;
+  }
+}
+
+@media (min-width: 520px) {
+  .rocket {
+      right: 0;
+  }
+}
+
+@media (min-width: 720px) {
+  .rocket {
+      right: 0;
+  }
+}
+
+@media (min-width: 1079px) {
+  .rocket {
+      right: 0;
+  }
+}
+
+.rocket {
+  position: absolute;
+  bottom: 0px;
+  transform: rotate(0deg);
+  animation: move 4000ms ease-out;
+}
+
+@keyframes move {
+  0% {
+    right: 110vw;
+    transform: rotate(90deg);
+    bottom: 50px;
+  }
+
+  45% {
+    transform: rotate(90deg);
+    bottom: 50px;
+  }
+
+  55% {
+    transform: rotate(90deg);
+    bottom: 50px;
+  }
+
+  65% {
+	bottom: 50px;
+  }
+  
+  70% {
+    transform: rotate(3deg);
+	bottom: 50px;
+  }
+  
+  80% {
+    right: 0px;
+    transform: rotate(0deg);
+	bottom: 50px;
+  }
+  
+  100% {
+     bottom: 0px;
+  }  
+}
+
+</style>
+</head>
+
+<body>
+
+	<div class="container">
+		<div class="rocket">
+			<img id="foguete" src="foguete.gif" width="175px" />
+		</div>
+	</div>
+	
+	<script>
+
+		function trocaImg() {
+			var foguete = document.getElementById("foguete");
+			foguete.src = "foguete_stop.gif";
+		}
+		
+		setTimeout(trocaImg, 4000);
+		
+	</script>
+
+	
+</body>
+</html>
