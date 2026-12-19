@@ -10,3 +10,5 @@ vendor/
 uploads/
 storage/
 backups/
+
+error_log
