@@ -1,25 +1,26 @@
 # Bacuri Labs
 
-Colecao de projetos experimentais, estudos e utilitarios desenvolvidos por Iuri Abreu Garcia — Bacuri Digital.
+Coleção de projetos experimentais, estudos e utilitários desenvolvidos por Iuri Abreu Garcia — Bacuri Digital.
 
-| Projeto | Descricao |
-|---|---|
-| [API CEP](api-cep/) | Consulta de enderecos |
-| [API Dollar](api-dollar/) | Consulta de cambio |
-| [API Euro](api-euro/) | Consulta de cambio |
-| [Foguete](foguete/) | Experimento web |
-| [Gera PDF](gera-pdf/) | Geracao de documentos em PHP |
-| [AgroRadar](agroradar/) | Pagina web historica |
+## Projetos
+
+| Projeto | Descrição | Material publicado |
+|---|---|---|
+| [API CEP](api-cep/) | Consulta de endereços | Build web |
+| [API Dollar](api-dollar/) | Consulta de câmbio | Build web |
+| [API Euro](api-euro/) | Consulta de câmbio | Build web |
+| [Foguete](foguete/) | Experimento web | Exemplos em PHP e HTML |
+| [Gera PDF](gera-pdf/) | Geração de documentos | Exemplo em PHP, sem biblioteca mPDF completa |
+| [AgroRadar](agroradar/) | Página histórica do projeto | HTML, sem API |
 
 ## Tecnologias
 
-PHP, JavaScript, HTML, CSS, React e integracoes.
+PHP, JavaScript, HTML, CSS, React e integrações.
 
 ## Escopo
 
-Colecao de importacoes historicas parciais. Alguns projetos contem builds compilados, nao o codigo-fonte original completo.
+Importações históricas parciais. Alguns projetos contêm builds compilados e não o código-fonte original completo. As consultas externas e os exemplos legados podem depender de serviços, versões ou bibliotecas que exigem atualização. Utilize cada pasta como referência de estudo; não há garantia de execução integral.
 
-## Portfolio
+## Portfólio
 
-- https://bacuridigital.com
-- https://github.com/domgaga79/bacuri-sistemas
+[Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
